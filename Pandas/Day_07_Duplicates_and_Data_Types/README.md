@@ -114,4 +114,4 @@ After completing this lesson, I should be able to:
 
 Day 08 — Text Cleaning
 
-**Status:** 🟡 In Progress
+
