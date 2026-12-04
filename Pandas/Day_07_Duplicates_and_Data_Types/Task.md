@@ -105,15 +105,15 @@ Answer these questions in your own words.
 
 ## ✅ Completion Checklist
 
-- [ ] Task 1 — Identify Duplicates
-- [ ] Task 2 — Remove Duplicates
-- [ ] Task 3 — Duplicate Based on Columns
-- [ ] Task 4 — Check Data Types
-- [ ] Task 5 — Convert Data Types
-- [ ] Task 6 — Practical Challenge
-- [ ] Answer all interview questions
-- [ ] Complete practice notebook
-- [ ] Review concepts without referring to notes
+- [x] Task 1 — Identify Duplicates
+- [x] Task 2 — Remove Duplicates
+- [x] Task 3 — Duplicate Based on Columns
+- [x] Task 4 — Check Data Types
+- [x] Task 5 — Convert Data Types
+- [x] Task 6 — Practical Challenge
+- [x] Answer all interview questions
+- [x] Complete practice notebook
+- [x] Review concepts without referring to notes
 
 ## 🏆 Completion Criteria
 
@@ -125,4 +125,4 @@ Before marking Day 07 as completed, make sure you can independently:
 - Convert columns into appropriate formats.
 - Complete the sales dataset challenge.
 
-**Status:** 🟡 In Progress
+
