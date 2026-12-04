@@ -91,15 +91,41 @@ Complete the following:
 
 Answer these questions in your own words.
 
-1. What is duplicate data?
-2. What is the difference between `duplicated()` and `drop_duplicates()`?
-3. What is the purpose of the `subset` parameter?
-4. What is the difference between `keep='first'` and `keep='last'`?
-5. What are data types in Pandas?
-6. What is the difference between `int64` and `float64`?
-7. What is the purpose of `astype()`?
-8. What happens if you convert invalid text into an integer?
-9. What is the difference between `astype()` and `pd.to_numeric()`?
+**1. What is duplicate data?**
+
+Duplicate data refers to repeated rows or records in a dataset that contain identical values across all columns or a specific set of key columns.
+
+**2. What is the difference between duplicated() and drop_duplicates()?**
+
+duplicated() only checks and flags duplicate rows by returning a True/False Series, whereas drop_duplicates() actually removes those duplicate rows and returns a cleaned DataFrame.
+
+**3. What is the purpose of the subset parameter?**
+
+subset lets you specify which exact column(s) Pandas should check for duplicates instead of checking every column in the DataFrame.
+
+**4. What is the difference between keep='first' and keep='last'?**
+
+keep='first' keeps the first occurrence of a duplicate and marks/drops all subsequent copies. keep='last' keeps the final occurrence and marks/drops earlier ones.
+
+**5. What are data types in Pandas?**
+
+Data types (dtypes) define the kind of values stored in a column (such as integers, decimals, text, dates, or booleans) and determine what operations can be performed on them.
+
+**6. What is the difference between int64 and float64?**
+
+int64 stores whole numbers without decimal points (e.g., 25), while float64 stores numbers with decimal points (e.g., 25.0 or 25.75) and supports NaN (missing) values.
+
+**7. What is the purpose of astype()?**
+
+astype() explicitly converts a Pandas Series or DataFrame column from one data type to another (e.g., converting text '10' into integer 10).
+
+**8. What happens if you convert invalid text into an integer?**
+
+Pandas raises a ValueError (e.g., ValueError: invalid literal for int() with base 10: 'abc') and crashes the operation because non-numeric characters cannot be parsed as integers.
+
+**9. What is the difference between astype() and pd.to_numeric()?**
+
+astype() is strict and crashes immediately if it hits invalid text, whereas pd.to_numeric() is built specifically for parsing numbers and includes an errors='coerce' option that safely turns invalid text into NaN instead of crashing.
 
 ---
 
