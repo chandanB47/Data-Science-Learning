@@ -70,7 +70,7 @@ Assessment-01/
 
 ## 🚀 Getting Started
 
-Install Pandas if required, open a Jupyter notebook or Google Colab, and follow [TASK.md](TASK.md). Keep the original CSV unchanged and use a separate working DataFrame for cleaning.
+Install Pandas if required, open a Jupyter notebook or Google Colab, and follow [TASK.md]([TASK.md](https://github.com/chandanB47/Data-Science-Learning/blob/main/Pandas/Assessment-01/Task.md)). Keep the original CSV unchanged and use a separate working DataFrame for cleaning.
 
 ## 📌 Rules
 
