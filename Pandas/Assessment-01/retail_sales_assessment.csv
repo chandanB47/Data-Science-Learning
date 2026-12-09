@@ -1,0 +1,64 @@
+Order_ID,Order_Date,Product,Category,Region,City,Quantity,Unit_Price,Sales,Status,Channel,Salesperson
+ORD001,2026-01-01,Laptop,Electronics,North,Delhi,2,45000,90000,Completed,Online,Priya
+ORD002,2026-01-02,Mobile,Electronics,North,Delhi,3,18000,54000,Cancelled,Online,Sneha
+ORD003,2026-01-03,Tablet,Electronics,North,Delhi,1,INR 12000,12000,Completed,Online,Priya
+ORD004,2026-01-04, HEADPHONES ,Accessories,South,Bangalore,1,1500,1500,Cancelled,Retail,Priya
+ORD005,2026-01-05,Keyboard,Accessories,East,Kolkata,8,900,7200,Completed,Online,Sneha
+ORD006,2026-01-06,Monitor, electronics ,East,Kolkata,6,10000,60000,Completed,Online,Rahul
+ORD007,2026-01-07,Laptop,Electronics,north ,Delhi,2,45000,90000,Pending,Online,Rahul
+ORD008,2026-01-08,Mobile,Electronics,East,Kolkata,6,18000,108000,Completed,Retail,Amit
+ORD009,2026-01-09,Tablet,Electronics,North,,7,12000,84000,Cancelled,Retail,Rahul
+ORD010,2026-01-10,Headphones,Accessories,North,Delhi,4,1500,6000,Completed,Online,Rahul
+ORD011,2026-01-11,Keyboard,Accessories,South,Bangalore,,900,1800,Completed,Retail,Rahul
+ORD012,2026-01-12,Monitor,Electronics,East,Kolkata,8,10000,80000,Completed,Retail,Rahul
+ORD013,2026-01-13,Laptop,Electronics,East,Kolkata,4,45000,,Completed,Online,Priya
+ORD014,2026-01-14,Mobile,Electronics,West,Mumbai,3,18000,54000,Pending,Retail,Priya
+ORD015,2026-01-15, TABLET ,Electronics,North,Delhi,6,12000,72000,Completed,Online,Rahul
+ORD016,2026-01-16,Headphones,Accessories,East,Kolkata,7,1500,10500, completed ,Online,Rahul
+ORD017,2026-01-17,Keyboard,Accessories,West,Mumbai,4,900,3600,Pending,Retail,Priya
+ORD018,2026-01-18,Monitor, electronics ,South,Bangalore,5,10000,50000,Completed,Retail,Sneha
+ORD019,2026-01-19,Laptop,Electronics,East,Kolkata,7,45000,315000,Completed,Online,Sneha
+ORD020,2026-01-20,Mobile,Electronics,north ,Delhi,2,18000,36000,Completed,Online,Priya
+ORD021,2026-02-01,Tablet,Electronics,North,Delhi,7,12000,84000,Pending,Retail,
+ORD022,2026-02-02,Headphones,Accessories,North,Delhi,5,1500,7500,Completed,Retail,Rahul
+ORD023,2026-02-03,Keyboard,Accessories,East,Kolkata,2,900,1800,Pending,Online,Sneha
+ORD024,2026-02-04,Monitor,Electronics,East,,1,10000,10000,Cancelled,Online,Amit
+ORD025,2026-02-05,Laptop,Electronics,South,Bangalore,5,45000,225000,Completed,Retail,Priya
+ORD026,2026-02-06,Mobile,Electronics,East,Kolkata,1,18000,18000,Pending,Online,Amit
+ORD027,2026-02-07,Tablet,Electronics,East,Kolkata,6,INR 12000,72000,Completed,Online,Priya
+ORD028,2026-02-08,Headphones,Accessories,North,Delhi,2,1500,3000,Pending,Online,Priya
+ORD029,2026-02-09, KEYBOARD ,Accessories,West,Mumbai,3,900,2700,Cancelled,Online,Rahul
+ORD030,2026-02-10,Monitor,Electronics,South,Bangalore,,10000,70000,Cancelled,Online,Rahul
+ORD031,2026-02-11,Laptop,Electronics,East,Kolkata,7,45000,315000,Pending,Retail,Amit
+ORD032,2026-02-12,Mobile,Electronics,South,Bangalore,4,18000,72000,Completed,Retail,Amit
+ORD033,2026-02-13,Tablet, electronics ,South,Bangalore,4,12000,48000,Completed,Online,Amit
+ORD034,2026-02-14,Headphones,Accessories,North,Delhi,4,1500,6000,Completed,Retail,Amit
+ORD035,2026-02-15,Keyboard,Accessories,East,Kolkata,4,900,,Pending,Online,Priya
+ORD036,2026-02-16,Monitor,Electronics,south ,Bangalore,8,10000,80000,Pending,Retail,Priya
+ORD037,2026-02-17,Laptop,Electronics,North,Delhi,2,45000,90000,Pending,Retail,Sneha
+ORD038,2026-02-18,Mobile,Electronics,West,Mumbai,7,18000,126000, completed ,Online,Amit
+ORD039,2026-02-19,Tablet,Electronics,East,Kolkata,7,12000,84000,Completed,Online,Priya
+ORD040,2026-02-20,Headphones,Accessories,West,Mumbai,4,1500,6000,Completed,Retail,Priya
+ORD041,2026-03-01,Keyboard,Accessories,West,,5,900,4500,Completed,Online,Sneha
+ORD042,2026-03-02,Monitor,Electronics,North,Delhi,2,10000,20000,Cancelled,Online,Amit
+ORD043,2026-03-03,Laptop,Electronics,South,Bangalore,4,45000,180000,Pending,Retail,Sneha
+ORD044,2026-03-04, MOBILE ,Electronics,West,Mumbai,4,18000,72000,Completed,Online,Sneha
+ORD045,2026-03-05,Tablet,Electronics,West,Mumbai,1,12000,12000,Completed,Retail,
+ORD046,2026-03-06,Headphones,Accessories,West,Mumbai,7,1500,10500,Completed,Online,Rahul
+ORD047,2026-03-07,Keyboard,Accessories,North,Delhi,4,900,3600,Cancelled,Online,Rahul
+ORD048,2026-03-08,Monitor,Electronics,North,Delhi,1,10000,10000,Cancelled,Retail,Priya
+ORD049,2026-03-09,Laptop,Electronics,North,Delhi,,45000,45000,Completed,Online,Amit
+ORD050,2026-03-10,Mobile,Electronics,West,Mumbai,4,18000,72000,Completed,Online,Amit
+ORD051,2026-03-11,Tablet,Electronics,West,Mumbai,2,12000,24000,Cancelled,Retail,Rahul
+ORD052,2026-03-12,Headphones,Accessories,East,Kolkata,4,1500,,Completed,Retail,Sneha
+ORD053,2026-03-13,Keyboard,Accessories,East,Kolkata,3,900,2700,Pending,Retail,Amit
+ORD054,2026-03-14,Monitor,Electronics,West,Mumbai,1,10000,10000,Cancelled,Online,Amit
+ORD055,2026-03-15,Laptop,Electronics,East,Kolkata,4,45000,180000,Completed,Retail,Amit
+ORD056,2026-03-16,Mobile,Electronics,East,Kolkata,4,INR 18000,72000,Completed,Online,Sneha
+ORD057,2026-03-17,Tablet,Electronics,North,Delhi,5,12000,60000,Cancelled,Retail,Amit
+ORD058,2026-03-18,Headphones,Accessories,East,Kolkata,3,1500,4500,Completed,Online,Priya
+ORD059,2026-03-19,Keyboard,Accessories,East,Kolkata,5,900,4500,Cancelled,Online,Rahul
+ORD060,2026-03-20,Monitor,Electronics,East,Kolkata,4,10000,40000,Cancelled,Retail,Rahul
+ORD005,2026-01-05,Keyboard,Accessories,East,Kolkata,8,900,7200,Completed,Online,Sneha
+ORD022,2026-02-02,Headphones,Accessories,North,Delhi,5,1500,7500,Completed,Retail,Rahul
+ORD047,2026-03-07,Keyboard,Accessories,North,Delhi,4,900,3600,Cancelled,Online,Rahul
