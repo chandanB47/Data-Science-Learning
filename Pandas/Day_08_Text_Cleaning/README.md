@@ -107,4 +107,4 @@ After completing this lesson, I should be able to:
 
 Day 09 — GroupBy
 
-**Status:** 🟡 In Progress
+
