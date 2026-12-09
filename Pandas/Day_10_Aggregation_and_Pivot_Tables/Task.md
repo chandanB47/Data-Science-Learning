@@ -32,7 +32,7 @@ Using `.agg()`, calculate the following for the Sales column:
 - Minimum sales
 - Maximum sales
 
-- [ ] Completed
+- [x] Completed
 
 ---
 
@@ -46,7 +46,7 @@ Group the data by Product and calculate:
 
 Use named aggregation.
 
-- [ ] Completed
+- [x] Completed
 
 ---
 
@@ -61,7 +61,7 @@ Create a pivot table displaying:
 
 Include grand totals using `margins=True`.
 
-- [ ] Completed
+- [x] Completed
 
 ---
 
@@ -75,26 +75,62 @@ Using your aggregation and pivot table results, identify:
 
 Write your conclusions in your own words.
 
-- [ ] Completed
+- [x] Completed
 
 ---
 
-## 🧠 Interview Questions
+## 🧠 Interview Questions and Answers
 
-1. What is aggregation, and why is `.agg()` used?
-2. What is the difference between `groupby()` and `pivot_table()`?
-3. Explain the purpose of `index`, `columns`, `values`, and `aggfunc` in a pivot table.
+### 1. What is aggregation, and why is `.agg()` used?
+
+Aggregation is the process of summarizing multiple data values into meaningful results, such as total, average, minimum, and maximum.
+
+The `.agg()` method allows us to perform one or multiple aggregation functions on one or more columns in a single statement.
+
+**Example:**
+
+```python
+df["Sales"].agg(["sum", "mean", "min", "max"])
+```
+
+### 2. What is the difference between `groupby()` and `pivot_table()`?
+
+`groupby()` groups data based on one or more columns and allows us to perform calculations on each group.
+
+`pivot_table()` summarizes data in a cross-tabular format by organizing values into rows and columns.
+
+GroupBy is useful for grouped calculations and data transformations, whereas pivot tables are particularly useful for comparing categories and creating analytical reports.
+
+### 3. Explain the purpose of `index`, `columns`, `values`, and `aggfunc` in a pivot table.
+
+- `index`: Specifies which column should be used as row labels.
+- `columns`: Specifies which column should be used as column labels.
+- `values`: Specifies which data column should be aggregated.
+- `aggfunc`: Specifies the aggregation function, such as sum, mean, or count.
+- `margins=True`: Adds overall row and column summaries, such as grand totals when using sum.
+
+**Example:**
+
+```python
+df.pivot_table(
+    index="Product",
+    columns="Region",
+    values="Sales",
+    aggfunc="sum",
+    margins=True
+)
+```
 
 ## ✅ Completion Checklist
 
-- [ ] Perform multiple aggregations.
-- [ ] Use GroupBy with `.agg()`.
-- [ ] Understand named aggregation.
-- [ ] Create and interpret pivot tables.
-- [ ] Answer interview questions.
+- [x] Perform multiple aggregations.
+- [x] Use GroupBy with `.agg()`.
+- [x] Understand named aggregation.
+- [x] Create and interpret pivot tables.
+- [x] Answer interview questions.
 
 ## ➡️ Next Step
 
 Day 11 — Combining Data (`concat()`, `merge()`, join types)
 
-**Status:** 🟡 In Progress
+
