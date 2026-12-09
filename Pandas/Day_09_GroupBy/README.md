@@ -110,4 +110,4 @@ After completing this lesson, I should be able to:
 
 Day 10 — Aggregation & Pivot Tables
 
-**Status:** 🟡 In Progress
+
