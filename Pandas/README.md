@@ -49,8 +49,8 @@ Use this checklist to track your learning progress.
 
 ### 🟠 Data Analysis
 
-- [ ] Day 09 — GroupBy
-- [ ] Day 10 — Aggregation & Pivot Tables
+- [x] Day 09 — GroupBy
+- [x] Day 10 — Aggregation & Pivot Tables
 
 ### 🟣 Data Transformation
 
