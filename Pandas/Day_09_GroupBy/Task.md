@@ -26,7 +26,7 @@ df = pd.DataFrame(data)
 
 Calculate the total sales for each product using `groupby()` and `sum()`.
 
-- [ ] Completed
+- [x] Completed
 
 ---
 
@@ -34,7 +34,7 @@ Calculate the total sales for each product using `groupby()` and `sum()`.
 
 Calculate the average sales for each region using `mean()`.
 
-- [ ] Completed
+- [x] Completed
 
 ---
 
@@ -42,7 +42,7 @@ Calculate the average sales for each region using `mean()`.
 
 Find the number of sales records for each product using `size()`.
 
-- [ ] Completed
+- [x] Completed
 
 ---
 
@@ -50,25 +50,62 @@ Find the number of sales records for each product using `size()`.
 
 Calculate total sales for each combination of `Product` and `Region`.
 
-- [ ] Completed
+- [x] Completed
 
 ---
 
-## 🧠 Interview Questions
+## 🧠 Interview Questions and Answers
 
-1. What is GroupBy in Pandas, and why is it used?
-2. What is the Split–Apply–Combine approach?
-3. What is the difference between `count()` and `size()`?
+### 1. What is GroupBy in Pandas, and why is it used?
+
+`groupby()` is a Pandas method used to group rows based on common values in one or more columns and perform calculations on each group.
+
+It is used to summarize data, compare categories, identify patterns, and calculate values such as total sales, average salary, and record counts.
+
+**Example:**
+
+```python
+df.groupby("Product")["Sales"].sum()
+```
+
+### 2. What is the Split–Apply–Combine approach?
+
+The Split–Apply–Combine approach describes how GroupBy processes data.
+
+- **Split:** Divide the dataset into groups based on common values.
+- **Apply:** Perform a calculation such as `sum()`, `mean()`, or `count()` on each group.
+- **Combine:** Combine the calculated results into a single output.
+
+For example, grouping sales by product, calculating total sales for each product, and displaying the summarized results.
+
+### 3. What is the difference between `count()` and `size()`?
+
+- `count()` counts only non-missing values within each group.
+- `size()` counts the total number of rows within each group, including rows containing missing values.
+
+**Example:**
+
+```python
+df.groupby("Product")["Sales"].count()
+
+df.groupby("Product").size()
+```
+
+If a group contains five records and two Sales values are missing:
+
+- `count()` returns 3.
+- `size()` returns 5.
+
 
 ---
 
 ## ✅ Completion Checklist
 
-- [ ] Understand GroupBy.
-- [ ] Group data by a single column.
-- [ ] Group data by multiple columns.
-- [ ] Perform calculations on grouped data.
-- [ ] Answer interview questions.
+- [x] Understand GroupBy.
+- [x] Group data by a single column.
+- [x] Group data by multiple columns.
+- [x] Perform calculations on grouped data.
+- [x] Answer interview questions.
 
 ## ➡️ Next Step
 
