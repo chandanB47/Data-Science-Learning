@@ -95,34 +95,85 @@ Complete the following:
 
 ---
 
-## 🧠 Interview Questions
+## 🧠 Interview Questions and Answers
 
-1. What is text cleaning in Pandas?
-2. What is the purpose of `.str`?
-3. Difference between `lower()` and `upper()`?
-4. What does `strip()` do?
-5. Difference between `rename()` and `replace()`?
-6. How do you find rows containing a particular word?
-7. Why is text standardization important before GroupBy?
-8. What happens when you apply string methods to missing values?
+### 1. What is text cleaning in Pandas?
+
+Text cleaning is the process of removing unwanted spaces, correcting inconsistent capitalization, replacing unwanted values, and standardizing text data to make it suitable for analysis.
+
+### 2. What is the purpose of `.str`?
+
+The `.str` accessor allows us to apply string operations to text values in a Pandas Series without writing individual loops.
+
+Example: `df["Name"].str.upper()`
+
+### 3. What is the difference between `lower()` and `upper()`?
+
+- `.str.lower()` converts text into lowercase letters.
+- `.str.upper()` converts text into uppercase letters.
+
+Example:
+
+- `"Python"` → `"python"` using `lower()`
+- `"Python"` → `"PYTHON"` using `upper()`
+
+### 4. What does `strip()` do?
+
+`.str.strip()` removes leading and trailing whitespace from text values. It does not remove spaces between words.
+
+Example: `"  Amit Kumar  "` → `"Amit Kumar"`
+
+### 5. What is the difference between `rename()` and `replace()`?
+
+- `rename()` changes column names or index labels.
+- `replace()` replaces existing data values with new values.
+
+Example:
+
+- `rename()` — Department → Team
+- `replace()` — HR → Human Resources
+
+### 6. How do you find rows containing a particular word?
+
+We can use `.str.contains()` with Boolean filtering to find rows containing a specific word or text pattern.
+
+```python
+df[df["Name"].str.contains("amit", case=False, na=False)]
+```
+
+`case=False` ignores capitalization differences, and `na=False` excludes missing values from the search results.
+
+### 7. Why is text standardization important before GroupBy?
+
+Text standardization ensures that values representing the same category are grouped together correctly.
+
+For example, Pandas treats `"electronics"`, `"Electronics"`, and `"ELECTRONICS"` as different categories. Standardizing them prevents incorrect grouping, counting, and aggregation.
+
+### 8. What happens when you apply string methods to missing values?
+
+Most Pandas string methods preserve missing values instead of converting them into text or raising an error.
+
+For example, applying `.str.upper()` to a missing value generally leaves it missing.
+
+For string searches such as `.str.contains()`, we can use `na=False` to treat missing values as non-matching values.
 
 ---
 
 ## ✅ Completion Checklist
 
-- [ ] Task 1 — Inspect Text Data
-- [ ] Task 2 — Clean Spaces
-- [ ] Task 3 — Standardize Text
-- [ ] Task 4 — Search Text
-- [ ] Task 5 — Rename Columns
-- [ ] Task 6 — Replace Values
-- [ ] Task 7 — Practical Challenge
-- [ ] Answer interview questions
-- [ ] Complete practice notebook
-- [ ] Revise concepts independently
+- [x] Task 1 — Inspect Text Data
+- [x] Task 2 — Clean Spaces
+- [x] Task 3 — Standardize Text
+- [x] Task 4 — Search Text
+- [x] Task 5 — Rename Columns
+- [x] Task 6 — Replace Values
+- [x] Task 7 — Practical Challenge
+- [x] Answer interview questions
+- [x] Complete practice notebook
+- [x] Revise concepts independently
 
 ## 🏆 Completion Criteria
 
 I should be able to clean inconsistent text columns, standardize values, rename columns, and prepare categorical data for analysis without following a tutorial.
 
-**Status:** 🟡 In Progress
+
