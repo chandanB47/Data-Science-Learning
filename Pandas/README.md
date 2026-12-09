@@ -44,8 +44,8 @@ Use this checklist to track your learning progress.
 
 ### 🟡 Data Cleaning
 
-- [ ] Day 07 — Duplicates & Data Types
-- [ ] Day 08 — Text Cleaning
+- [x] Day 07 — Duplicates & Data Types
+- [x] Day 08 — Text Cleaning
 
 ### 🟠 Data Analysis
 
