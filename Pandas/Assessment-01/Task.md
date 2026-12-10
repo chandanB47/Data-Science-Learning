@@ -8,8 +8,8 @@ Use `datasets/retail_sales_assessment.csv`. Preserve the raw dataset and display
 
 ## Section 1 — Pandas Basics (5 marks)
 
-- [ ] **Task 01 — Series creation 🟢 (2):** Create a Series of monthly sales targets: 250000, 300000, 280000, 350000, 400000, indexed January through May. Display the Series, first and last values.
-- [ ] **Task 02 — DataFrame creation 🟢 (3):** Create and display the DataFrame below. Identify the object types of the DataFrame and Employee column.
+- [x] **Task 01 — Series creation 🟢 (2):** Create a Series of monthly sales targets: 250000, 300000, 280000, 350000, 400000, indexed January through May. Display the Series, first and last values.
+- [x] **Task 02 — DataFrame creation 🟢 (3):** Create and display the DataFrame below. Identify the object types of the DataFrame and Employee column.
 
 | Employee | Department | Target |
 |---|---|---:|
@@ -20,16 +20,16 @@ Use `datasets/retail_sales_assessment.csv`. Preserve the raw dataset and display
 
 ## Section 2 — Loading & Inspection (8 marks)
 
-- [ ] **Task 03 — Load dataset 🟢 (2):** Load the CSV into a DataFrame and display it.
-- [ ] **Task 04 — Inspect records 🟢 (2):** Display first five and last five rows and the number of rows and columns.
-- [ ] **Task 05 — Understand structure 🟢 (2):** Display column names, data types and non-null counts.
-- [ ] **Task 06 — Statistical summary 🟢 (2):** Generate descriptive statistics for numerical columns and write two observations.
+- [x] **Task 03 — Load dataset 🟢 (2):** Load the CSV into a DataFrame and display it.
+- [x] **Task 04 — Inspect records 🟢 (2):** Display first five and last five rows and the number of rows and columns.
+- [x] **Task 05 — Understand structure 🟢 (2):** Display column names, data types and non-null counts.
+- [x] **Task 06 — Statistical summary 🟢 (2):** Generate descriptive statistics for numerical columns and write two observations.
 
 ## Section 3 — Data Selection (8 marks)
 
-- [ ] **Task 07 — Single column 🟢 (1):** Display Product.
-- [ ] **Task 08 — Multiple columns 🟢 (2):** Display Order_ID, Product, Region and Sales.
-- [ ] **Task 09 — Label-based selection 🟢 (2):** Select index labels 5 through 10 inclusive.
+- [x] **Task 07 — Single column 🟢 (1):** Display Product.
+- [x] **Task 08 — Multiple columns 🟢 (2):** Display Order_ID, Product, Region and Sales.
+- [x] **Task 09 — Label-based selection 🟢 (2):** Select index labels 5 through 10 inclusive.
 - [ ] **Task 10 — Position-based selection 🟡 (3):** Select the first seven rows and first four columns by integer position. Explain label-based versus position-based selection.
 
 ## Section 4 — Filtering (12 marks)
