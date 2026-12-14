@@ -76,7 +76,7 @@ The dataset contains intentional data-quality issues for practice. Preserve the 
 
 ## 🚀 How to Start
 
-1. Open [TASK.md](TASK.md) for the complete assessment.
+1. Open [[TASK.md](https://github.com/chandanB47/Data-Science-Learning/blob/main/Pandas/Assessment-01/Task.md)](TASK.md) for the complete assessment.
 2. Open your assessment notebook in Google Colab or Jupyter Notebook.
 3. Make the CSV available to your notebook and use the correct file path for your environment.
 4. Attempt each task independently and display the code and output.
